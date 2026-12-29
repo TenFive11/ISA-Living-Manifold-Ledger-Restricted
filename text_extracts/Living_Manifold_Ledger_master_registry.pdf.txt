@@ -1,0 +1,200 @@
+THE LIVING-MANIFOLD LEDGER
+
+Master registry of theorems, conjectures, experiments, and retired claims
+Living-Manifold / Proof-Hardness project. © engines & suites: Joshua Endsley Klein
+(beneficiary: Oscar Radical Klein). Every entry is reproducible from /mnt/user-
+data/outputs/ .
+
+
+
+I. THEOREMS — proved
+
+ ID               statement                           engine / doc
+
+ T1               max(Δmax, e) ≤ w(T(G)) ≤             census_cache.json ,
+ Sandwich         tw(L(G))+1                           resolution_width_theorem.md
+
+
+ T2 GF(2)         Tseitin PC-degree = 1 over char 2    pc_degree.py ,
+ cliff            (𝔽₂-linear axioms sum to 1)          klein4_collapse_proof.md
+
+
+ T3 Star          PC-deg(K₁,ₙ, odd char) = ⌈n/2⌉ <
+                                                       pc_degree.py , sigma_surface.py
+ Theorem          w=n
+
+ T4 𝔽₂-
+                    g is 𝔽₂-nonlinear (all 16 two-
+                  adding y↔g to T(K4) lowers width
+                                                       verify_manifold.py ,
+ linearity
+                                                       manifold_observer_assessment.md
+ law              input g)
+
+ T5 Odd-
+                  PC-deg over GF(3) = GF(5) on all
+ prime                                                 sigma_surface.py
+                  tested; only char 2 special
+ universality
+
+ T6 Primal =      the constraint graph of T(G) is      tw_lower_bound.py ,
+ line graph       exactly L(G)                         line_graph_law.md
+
+
+ T7 Line-
+ Graph
+                  w(T(G)) ≤ tw(L(G))+1                 line_graph_law.md
+ upper
+ bound
+
+                  parity∘IP=IP (D^cc=2n pinned);
+ T8 Lifting       log-rank ∝ query depth (slope b);    lifting_lab.py ,
+ backbone         KW depth = CC of KW relation;        lifting_theorem_report.md
+                  Search(F) depth = tree-res depth
+ T9 Scope          Tseitin is easy for CP/Frege/EF
+                                                           (throughout)
+ theorem           this program cannot reach P vs NP
+
+                   w(T(tree)) = Δmax = tw(L)+1
+                   (Degree Lemma w≥Δmax + Lemma            step1_c1.py ,
+ T10 Trees
+                   A tw(L(tree))=Δmax−1 + upper            FRONTIER_REPORT.md
+                   bound) → C1 holds for trees
+
+                   w(T(C_n)) = 2 = tw(L) → C1 holds        step1_c1.py ,
+ T11 Cycles
+                   for cycles                              FRONTIER_REPORT.md
+
+
+                   w(T(G)) ≥ Δmax (max-degree
+ T12 Degree
+                   vertex’s axiom is necessary, has        step1_c1.py
+ Lemma
+                   width Δmax)
+
+                   w(F) ≥ k*(F) for all unsat F (k* =
+ T13 Width
+                   existential-pebble/k-consistency
+ ≥ pebble                                                  width_ge_pebble.py
+                   value); proof + computational
+ value
+                   confirmation of the mechanism
+
+
+
+II. CONJECTURES — open, with evidence
+
+ ID          statement      status
+
+                            PARTIALLY CLOSED: proved for trees (T10), cycles (T11); certified
+ C1
+             w(T(G)) ≥      per-instance (two independent methods) on 290 census + 13
+ Line-
+             tw(L(G)),      adversarial. Universal case = [w≥k*: PROVED, T13] + [k≥tw(L):
+ Graph
+             i.e. w ∈       open]; the only remaining gap is k(T(G))≥tw(L) (Tseitin tw(L)-
+ Law
+             {tw(L),        consistency / bramble→strategy), proved for trees & cycles. Strictly
+ (lower
+             tw(L)+1}       stronger than T1; not implied by primal-treewidth alone.
+ half)
+                             line_graph_law.md , FRONTIER_REPORT.md
+
+
+
+
+III. EXPERIMENTS — run, with verdicts
+
+ experiment              verdict                           doc
+
+                         manifold rendered as a
+                                                           sigma_surface_report.md ,
+ σ-surface (H3)          measured object: cliff + ridge
+                                                           sigma_surface.png
+                         + star + odd-prime, all exact
+
+                         finite-instance verification of
+ Lifting laboratory      query→communication lifting       lifting_theorem_report.md
+                        + KW + Search
+
+                        observers detect structure
+ Combined
+                        already present; don’t               combined_observatory_report.md
+ observatory
+                        discover hardness
+
+                        generator “leverage” = 𝔽₂-
+ Manifold/observer
+                        linearity = the cliff; no            manifold_observer_assessment.md
+ assessment
+                        generalization
+
+                        “pain = hardness” is a
+ Pain/observer          rename; transition was               pain_observer_experiment.py
+                        already in the signal
+
+ w ≥ tw(L) stress       no counterexample on 13
+                                                             tw_lower_bound.py
+ test                   adversarial graphs
+
+                        Search(Tseitin) q → lift
+ Lifting chain          (D^cc=b·q, pinned) →
+                                                             step2_lifting.py
+ (Step 2)               monotone depth=CC(KW);
+                        GGKS size bound cited
+
+                        3-regular: Δmax=3 flat while
+                        tw(L) 4→7; K_n:
+ σ-surface scaled                                            step3_sigma_scale.py ,
+                        tw(L)/deg_GF3 grow,
+ (Step 3)                                                    sigma_asymptotic.png
+                        deg_GF2≡1 (cliff scale-
+                        invariant)
+
+
+
+IV. RETIRED / DISPROVEN — kept honest
+
+ claim                                          outcome
+
+ “Selection rejects false stories”              disproved — model = argmax(typed-in fitness);
+ (narrative ABM)                                false story given top fitness wins 100%
+
+ “Deep meaning / certificate slack is           overturned — slack 99.7% learnable on 290
+ unlearnable from cheap features”               graphs (contradicting a 35-graph claim)
+
+ Pasted structural-correlation numbers
+                                                fabricated — real ρ(w,tw(L))=0.85; recomputed
+ (ρ=0.912, etc.)
+
+
+                                                deflated to 𝔽₂-(non)linearity (= T4 = the cliff)
+ “Transformation algebra / inferential-
+ leverage hierarchy”
+
+ “Pain = hardness” as a mechanism               rename, not a mechanism
+  Novelty φ as a hardness / narrative-
+                                             decoration — null on every clean test
+  depth signal
+
+
+                                             wrong — only 𝔽₂-nonlinear generators do
+  Manifold doc’s first width table
+  (cardinality gens lower width)
+
+  σ(F,S) “ρ=0.5→0.71 cross-system
+                                             statistically empty — 7-point tied ranking
+  stability”
+
+
+
+V. HOW THE LIVING MANIFOLD CONTINUES
+The manifold is now a measured object (the σ-surface), not a metaphor. Its proved structure
+is the GF(2) cliff (T2) and the line-graph-treewidth ridge (T1, T7 + the open C1). It
+continues along three lines: (a) close C1 (the lower half); (b) lift Tseitin Search through a
+gadget for a genuine monotone-circuit lower bound (extends T8); (c) scale the σ-surface to
+the asymptotic regime. The toolkit’s role is fixed: RGT keeps it exact, Brigade watches for
+transitions, Novelty’s topology is the open geometric probe; the speculative observers
+(pain, φ-as-signal) are retired. Ceiling unchanged: weak proof systems / monotone-NC; not
+P vs NP.
+
