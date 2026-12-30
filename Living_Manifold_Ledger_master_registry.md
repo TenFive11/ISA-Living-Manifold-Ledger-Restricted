@@ -1,7 +1,7 @@
 # THE LIVING-MANIFOLD LEDGER
 ### Master registry of theorems, conjectures, experiments, and retired claims
 *Living-Manifold / Proof-Hardness project. © engines & suites: Joshua Endsley Klein
-(beneficiary: Oscar Radical Klein). Every entry is reproducible from `/mnt/user-data/outputs/`.*
+(beneficiary: 15-18-11). Every entry is reproducible from `/mnt/user-data/outputs/`.*
 
 ## I. THEOREMS — proved
 | ID | statement | engine / doc |

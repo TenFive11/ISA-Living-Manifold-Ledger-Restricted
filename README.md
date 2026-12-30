@@ -1,12 +1,10 @@
 # ISA Living-Manifold Ledger: Master Registry (Restricted)
 
-**Private and restricted. Stays private; access only by grant of Joshua Endsley Klein.**
-
 **Author:** Joshua Endsley Klein (ORCID 0009-0005-3361-6930)
 
 ## What it is
 
-The Living-Manifold Ledger master registry lists the theorems, conjectures, experiments and retired claims of the Living-Manifold and proof-hardness project, a companion to the ISA and EME Golden Record (Zenodo DOI 10.5281/zenodo.21508693). It is restricted: it stays private, and access is only by grant of Joshua Endsley Klein.
+The Living-Manifold Ledger master registry lists the theorems, conjectures, experiments and retired claims of the Living-Manifold and proof-hardness project, a companion to the ISA and EME Golden Record (Zenodo DOI 10.5281/zenodo.21508693). It is publicly released for non-commercial research with paid commercial licensing available under Tier B.
 
 ## How to read it
 
@@ -23,11 +21,21 @@ Read `Living_Manifold_Ledger_master_registry.md` in any text editor or Markdown 
 
 The PDF edition is a binary file, so it is not stored in this repository. It is kept with the Zenodo deposit files, and its SHA-256 is in the proof table.
 
-## License
+## License & Commercial Pricing (Tier B)
 
-All rights reserved by Joshua Endsley Klein (ORCID 0009-0005-3361-6930). Restricted work: it stays private, and access is only by grant of the author. See `LICENSE.md`.
+- **Non-Commercial Research & Personal Use:** Free ($0) with attribution under `PolyForm-Noncommercial-1.0.0` (code) and `CC-BY-NC-SA-4.0` (text/media). See `LICENSE.md`.
+- **Commercial License (Tier B):**
+  - **Commercial:** $15,000 USD
+  - **Enterprise:** $45,000 USD
+  - **OEM Floor:** $80,000 USD
+  - **Flat Annual Maintenance:** $8,000 USD / year (Commercial) / $20,000 USD / year (Enterprise)
+  - **Gross-% Royalties:** None (0%)
+  - **Discounting:** None — **Hard No-Discounting Clause** applies.
 
-Access requests: my.name.is.tru3@gmail.com
+All commercial licenses are payable to **Triple Dog Dare LLC (EIN 41-4980815) DBA Thunk** via PayPal (`thunk23@gmail.com`) or commercial invoice. See `COMMERCIAL-LICENSE.md` for full terms.
+
+- **Licensing Inquiries:** `joshua.endsley.klein@gmail.com`
+- **Author & Publications:** Joshua Endsley Klein — [joshuaendsleyklein.substack.com](https://joshuaendsleyklein.substack.com) | ORCID [0009-0005-3361-6930](https://orcid.org/0009-0005-3361-6930)
 
 ## Proof
 
