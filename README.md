@@ -2,6 +2,15 @@
 
 **Author:** Joshua Endsley Klein (ORCID 0009-0005-3361-6930)
 
+## Thunk Cloud hosted service and licenses
+
+Related hosted services from **Triple Dog Dare LLC DBA Thunk**:
+
+- **Thunk Novelty Cloud** — Research simulations of novelty, emergence and regime change. [Open the hosted service](https://thunk-novelty.pages.dev/) · [Buy a license](https://thunk-novelty.pages.dev/license)
+- **Thunk RGT Cloud** — Exact algebra, topology and conflicting-evidence analysis. [Open the hosted service](https://thunk-rgt.pages.dev/) · [Buy a license](https://thunk-rgt.pages.dev/license)
+
+Hosted subscriptions are coming soon. Commercial licenses can be purchased now.
+
 ## What it is
 
 The Living-Manifold Ledger master registry lists the theorems, conjectures, experiments and retired claims of the Living-Manifold and proof-hardness project, a companion to the ISA and EME Golden Record (Zenodo DOI 10.5281/zenodo.21508693). It is publicly released for non-commercial research with paid commercial licensing available under Tier B.
@@ -38,7 +47,7 @@ The PayPal pay links above are the way to buy. Buyers must enter their legal com
 
 At checkout, enter your legal company name and name the repository (ISA-Living-Manifold-Ledger-Restricted) in the memo.
 
-For yearly maintenance fees and yearly revenue royalties, a PayPal invoice is issued automatically by **Triple Dog Dare LLC DBA Thunk.** Licensing and payment are fully automated, with no negotiation and no calls.
+Annual maintenance can be purchased through the [maintenance options](https://thunk-novelty.pages.dev/license), or requested by emailing joshua.endsley.klein@gmail.com for a manual invoice. Yearly revenue royalties are invoiced manually by **Triple Dog Dare LLC DBA Thunk**.
 
 **Enterprise Annual Maintenance ($20,000 USD / year):** [Pay Enterprise maintenance](https://www.paypal.com/ncp/payment/PLB-2V3ZFP88897E). **Commercial Annual Maintenance ($8,000 USD / year):** contact [joshua.endsley.klein@gmail.com](mailto:joshua.endsley.klein@gmail.com). Yearly revenue royalties are invoiced by PayPal.
 
